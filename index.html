@@ -715,8 +715,8 @@ function attachCleaner(){
  btn.addEventListener("click",()=>{
   if(btn.disabled)return;btn.disabled=true;cleaner.classList.remove("running");void cleaner.offsetWidth;cleaner.classList.add("running");
   try{if(typeof playSound==="function")playSound("start")}catch(e){}
-  try{if(typeof speak==="function")speak("Alper siivoaa kaupan!")}catch(e){}
-  try{if(typeof showToast==="function")showToast("✨ Kauppa siivottu!")}catch(e){}
+  try{if(typeof speak==="function")speak("Alper, siivoa oma kauppasi itse!")}catch(e){}
+  try{if(typeof showToast==="function")showToast("🧹 Alper, siivoa oma kauppasi itse!")}catch(e){}
   if(typeof window.akStartCleaningParade==="function")window.akStartCleaningParade(cleaner,btn);else setTimeout(()=>{cleaner.classList.remove("running");btn.disabled=false},5100);
  });
 }
